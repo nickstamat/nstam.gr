@@ -1,8 +1,4 @@
 [build]
-  publish = "dist/"
-  command = "npm run build:production"
-
-[build.environment]
-  NODE_ENV = "production"
-  NODE_VERSION = "20.11.0"
-  NPM_VERSION = "10.3.0"
+  publish = "public/"
+  # Stamp the deployed commit into the footer; Netlify sets COMMIT_REF and runs this in bash.
+  command = "sed -i \"s/__COMMIT_REF__/$COMMIT_REF/; s/__COMMIT_SHORT__/${COMMIT_REF:0:7}/\" public/index.html"
