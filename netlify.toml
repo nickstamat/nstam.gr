@@ -2,3 +2,12 @@
   publish = "public/"
   # Stamp the deployed commit into the footer; Netlify sets COMMIT_REF and runs this in bash.
   command = "sed -i \"s/__COMMIT_REF__/$COMMIT_REF/; s/__COMMIT_SHORT__/${COMMIT_REF:0:7}/\" public/index.html"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # No JS on the page, so everything but the inline <style> and same-origin assets is denied.
+    Content-Security-Policy = "default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"

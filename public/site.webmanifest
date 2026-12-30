@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "short_name": "",
+  "name": "Nikolaos Stamatopoulos",
+  "short_name": "nstam",
   "icons": [
     {
       "src": "/android-chrome-192x192.png?v=bORzvkb30r",
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#1f222a",
+  "background_color": "#1f222a",
   "display": "standalone"
 }
