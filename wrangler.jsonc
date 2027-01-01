@@ -1,0 +1,8 @@
+{
+  // Static files only: no Worker script runs, Cloudflare serves public/ as-is.
+  "name": "nstam-gr",
+  "compatibility_date": "2027-01-01",
+  "assets": {
+    "directory": "public"
+  }
+}
